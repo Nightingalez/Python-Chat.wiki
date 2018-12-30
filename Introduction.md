@@ -1,1 +1,0 @@
-Welcome to group MTA18332's chat system. This is a mini-project that was developed using Python with the aim of making a chat system that works with a server and multiple clients as per the requirements. This wiki contains information about the process of developing the system as well as instructions on how to use it. 
