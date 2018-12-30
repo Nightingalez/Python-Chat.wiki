@@ -3,6 +3,8 @@ This page will provide instructions on how to use the chat system. The instructi
 To start the chat program:
 * Start the server by running Server.py
 * Start the client by running Client.py
+* Enter your IPv4 address in the console (to test it locally, you can use 127.0.0.1)
+* Enter the port (the default port is 33000)
 
 To choose a username:
 * Press the text box at the bottom of the chat window
